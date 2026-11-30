@@ -56,7 +56,7 @@ function TermsAndConditions() {
         <h1 className="font-poppins font-bold text-[26px] sm:text-[30px] text-ink mb-1">
           Terms &amp; <span className="text-gradient">Conditions</span>
         </h1>
-        <p className="text-[13px] text-ink-3">Effective Date: 25 May 2026 · Version 1.0</p>
+        <p className="text-[13px] text-ink-3">Effective Date: 30 November 2026 · Version 1.1</p>
       </div>
 
       {/* Preamble */}
@@ -64,8 +64,10 @@ function TermsAndConditions() {
         <h2 className="font-poppins font-semibold text-[15px] text-ink mb-2">Preamble</h2>
         <p className="text-[14px] text-ink-2 leading-relaxed">
           <span className="text-gradient font-semibold">Brainz-Dev</span> ("we," "us," or
-          "our") operates online applications that complement user engagement with Freshdesk
-          and Freshservice features. These Terms of Service govern use of any Application and
+          "our") operates online applications and extensions that complement user engagement
+          with Freshworks products (such as Freshdesk and Freshservice) and Zoho products
+          (such as Zoho Desk, Zoho CRM, and Zoho Books). These Terms of Service govern use of
+          any Application and
           form a binding contractual agreement between you and Brainz-Dev.
         </p>
       </div>
@@ -96,8 +98,13 @@ function TermsAndConditions() {
       <Section title="1. Definitions">
         <div className="space-y-2">
           <BoldItem label="1.1 Application">
-            Any Brainz-Dev application acquired through{" "}
+            Any Brainz-Dev application or extension acquired through the Freshworks
+            Marketplace (
             <span className="text-ink font-medium break-all">https://www.freshworks.com/apps</span>
+            ) or the Zoho Marketplace (
+            <span className="text-ink font-medium break-all">https://marketplace.zoho.com</span>
+            ), including extensions for Zoho Desk, Zoho CRM, Zoho Books, and other Zoho
+            products.
           </BoldItem>
           <BoldItem label="1.2 Confidential Information">
             Information designated or reasonably considered confidential, marked as such, or
@@ -140,6 +147,14 @@ function TermsAndConditions() {
           </BoldItem>
           <BoldItem label="1.12 Freshworks Website">
             The website located at www.freshworks.com
+          </BoldItem>
+          <BoldItem label="1.13 Host Platform">
+            The third-party product on which an Application runs, such as Freshdesk,
+            Freshservice, Zoho Desk, Zoho CRM, or Zoho Books.
+          </BoldItem>
+          <BoldItem label="1.14 Platform Provider">
+            The company that provides the Host Platform and its marketplace: Freshworks Inc.
+            for Freshworks products, and Zoho Corporation for Zoho products.
           </BoldItem>
         </div>
       </Section>
@@ -209,6 +224,17 @@ function TermsAndConditions() {
           activity. Notify <EmailLink /> immediately upon suspecting unauthorized access.
           Brainz-Dev is not liable for losses from credential negligence.
         </p>
+        <p className="mt-3 text-ink font-medium">3.6 Host Platform Terms:</p>
+        <p>
+          Your use of the Host Platform remains governed by your own agreement with the
+          Platform Provider, including the Freshworks terms or the Zoho Terms of Service (
+          <a href="https://www.zoho.com/terms.html" target="_blank" rel="noopener noreferrer" className="text-brand hover:text-brand/80 transition-colors underline underline-offset-2">
+            https://www.zoho.com/terms.html
+          </a>
+          ). The Application is provided by Brainz-Dev, not by the Platform Provider. The
+          Platform Provider is not a party to these Terms and is not responsible for the
+          Application or for support of it.
+        </p>
       </Section>
 
       <Section title="4. User Conduct">
@@ -270,12 +296,20 @@ function TermsAndConditions() {
         </ClauseItem>
         <div className="space-y-1.5 mt-1 pl-2">
           <ClauseItem id="(a)">
-            Brainz-Dev will not store data beyond the requested field and associated Freshdesk
-            ticket, nor passively or automatically read Freshdesk data.
+            Brainz-Dev will not store data beyond the requested field and associated record,
+            nor passively or automatically read data in the Host Platform.
           </ClauseItem>
           <ClauseItem id="(b)">
-            Brainz-Dev will not write Content to Freshdesk except as necessary for Application
-            provision.
+            Brainz-Dev will not write Content to the Host Platform except as necessary for
+            Application provision.
+          </ClauseItem>
+          <ClauseItem id="(c)">
+            Extensions for Zoho products (such as Zoho Desk, Zoho CRM, and Zoho Books) access
+            your Zoho data only through Zoho's official APIs, using the permissions you approve
+            when authorising the extension. That data is not copied to Brainz-Dev servers
+            unless the extension's marketplace listing clearly states otherwise. Extension
+            settings, such as saved views, are stored in Zoho's extension storage for your
+            Zoho organisation.
           </ClauseItem>
         </div>
         <ClauseItem id="5.3">
@@ -315,8 +349,9 @@ function TermsAndConditions() {
           If an Application requires payment, the purchase price is disclosed before access.
         </ClauseItem>
         <ClauseItem id="7.2">
-          Freshworks exclusively handles payments. Direct billing disputes, payment processing
-          issues, refund requests, or chargebacks to Freshworks. Brainz-Dev has no liability
+          The Platform Provider whose marketplace you purchased the Application from
+          (Freshworks or Zoho) handles payments. Direct billing disputes, payment processing
+          issues, refund requests, or chargebacks to that Platform Provider. Brainz-Dev has no liability
           for payment processing errors, failed transactions, or refund requests.
         </ClauseItem>
         <ClauseItem id="7.3">
@@ -433,7 +468,7 @@ function TermsAndConditions() {
             That Application access is timely, secure, uninterrupted, or error-free.
           </ClauseItem>
           <ClauseItem id="(b)">
-            That the Application is compatible with all Freshworks features or programs.
+            That the Application is compatible with all Host Platform features or programs.
           </ClauseItem>
           <ClauseItem id="(c)">
             That Application defects will be corrected.

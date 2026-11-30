@@ -57,7 +57,7 @@ function PrivacyPolicy() {
           Privacy <span className="text-gradient">Policy</span>
         </h1>
         <p className="text-[13px] text-ink-3">
-          Effective Date: 25 May 2026 · Version 1.0
+          Effective Date: 30 November 2026 · Version 1.1
         </p>
       </div>
 
@@ -75,7 +75,13 @@ function PrivacyPolicy() {
           <span className="text-ink font-medium">
             https://www.freshworks.com/apps
           </span>{" "}
-          (each an "Application").
+          and the Zoho Marketplace at{" "}
+          <span className="text-ink font-medium">
+            https://marketplace.zoho.com
+          </span>{" "}
+          (each an "Application"), including applications for Freshdesk and
+          Freshservice and extensions for Zoho products such as Zoho Desk, Zoho
+          CRM, and Zoho Books.
         </p>
         <p>
           This Privacy Policy ("Policy") explains what personal data we collect,
@@ -146,7 +152,8 @@ function PrivacyPolicy() {
           <div className="space-y-2">
             <BoldItem label="Account & purchase data">
               Name, business email address, company name, billing details, and
-              Freshworks domain when you purchase or trial an Application.
+              your Freshworks domain or Zoho organisation when you purchase,
+              trial, or install an Application.
             </BoldItem>
             <BoldItem label="Support communications">
               The content of emails and messages you send to us, including any
@@ -179,12 +186,57 @@ function PrivacyPolicy() {
         <SubSection title="2.3 Data we do NOT collect">
           <p>
             We do <span className="text-ink font-medium">not</span> passively or
-            automatically read your Freshdesk or Freshservice ticket data. We
+            automatically read your data in Freshdesk, Freshservice, Zoho Desk,
+            Zoho CRM, Zoho Books, or any other platform our Applications connect
+            to. We
             access only the specific fields that you explicitly configure the
             Application to read or write, and only to the extent necessary to
             provide the Application's functionality. We never collect Sensitive
             Personal Data unless you deliberately submit it to us (e.g., in a
             support email), in which case we use it only to resolve your query.
+          </p>
+        </SubSection>
+
+        <SubSection title="2.4 Zoho extensions and integrations">
+          <p>
+            This section applies to our extensions for Zoho products, including
+            Zoho Desk, Zoho CRM, and Zoho Books, and to our applications that
+            connect to Zoho services from another platform (for example, a
+            Freshdesk application that connects to Zoho Books). When you install
+            one, you authorise it with your Zoho account and approve the
+            permissions (scopes) it requests. The exact permissions for each
+            extension are shown on its marketplace listing and on the consent
+            screen during installation, and the extension only accesses the
+            records those permissions allow, such as tickets, contacts, leads,
+            deals, invoices, or other records in the relevant Zoho product.
+          </p>
+          <p>Data accessed through these permissions:</p>
+          <BulletList
+            items={[
+              "is read and updated through Zoho's official APIs, only to provide the extension's features and to carry out the actions you take;",
+              "is not sold, used for advertising, or used for any purpose unrelated to the extension;",
+              "is not copied to or stored on Brainz-Dev servers, unless an extension's marketplace listing clearly states otherwise and explains why;",
+              "stays within the Zoho data centre that hosts your Zoho organisation where the extension runs inside the Zoho product; and",
+              "respects each user's existing role and permissions in the Zoho product.",
+            ]}
+          />
+          <p>
+            Extension settings, such as saved views, filters, and preferences,
+            are stored in Zoho's extension storage for your Zoho organisation,
+            linked to your Zoho user ID. They are removed when you delete them
+            or uninstall the extension. If a future extension needs to process
+            data on our own servers, we will update this Policy and say so on
+            that extension's listing before it is released. Zoho's own handling of your data is described in the Zoho Privacy
+            Policy at{" "}
+            <a
+              href="https://www.zoho.com/privacy.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-brand hover:text-brand/80 transition-colors underline underline-offset-2"
+            >
+              https://www.zoho.com/privacy.html
+            </a>
+            .
           </p>
         </SubSection>
       </Section>
@@ -273,6 +325,11 @@ function PrivacyPolicy() {
             infrastructure, email delivery, analytics) under written contracts
             that require them to maintain adequate data protection standards
             consistent with applicable law including the GDPR.
+          </BoldItem>
+          <BoldItem label="Platform Providers">
+            Freshworks Inc. and Zoho Corporation operate the platforms and
+            marketplaces through which our Applications are sold and run. They
+            process your data under their own privacy policies, not this one.
           </BoldItem>
           <BoldItem label="Complementary service providers">
             Third parties whose services are directly complementary to the
@@ -490,7 +547,8 @@ function PrivacyPolicy() {
       <Section title="13. Third-Party Websites and Services">
         <p>
           Our Applications and Website may contain links to third-party
-          websites, including the Freshworks Marketplace. This Policy applies
+          websites, including the Freshworks Marketplace and the Zoho
+          Marketplace. This Policy applies
           only to Brainz-Dev's own Applications and Website. We do not exercise
           control over third-party sites and are not responsible for their
           content or privacy practices. We encourage you to review the privacy
